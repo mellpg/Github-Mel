@@ -1,181 +1,141 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+a+Mel+%F0%9F%91%8B;Full+Stack+%7C+Django+%7C+Automa%C3%A7%C3%A3o;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&pause=1200&color=A855F7&center=true&vCenter=true&width=640&lines=Ol%C3%A1%2C+sou+a+Mel+Pereira+Guimar%C3%A3es;Desenvolvedora+Full+Stack+%7C+Django;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o" alt="Typing SVG" />
 </h1>
 
 <p align="center">
-  <strong>💜 Estudante de Ciência da Computação · Desenvolvedora Full Stack · Automação de Processos</strong><br>
-  📍 Rio de Janeiro, Brasil · 🎓 UVA · 🔬 PIBIT/CNPq · ⚡ Fundadora IEEE CS Student Chapter
+  <strong>Estudante de Ciência da Computação · Desenvolvedora Full Stack</strong><br>
+  Rio de Janeiro, Brasil · UVA · PIBIT/CNPq · IEEE Computer Society
 </p>
 
 <p align="center">
-  <a href="mailto:melp68984@gmail.com"><img src="https://img.shields.io/badge/Email-melp68984@gmail.com-A855F7?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/mel-pereira-3207903a9"><img src="https://img.shields.io/badge/LinkedIn-Mel%20Pereira-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://wa.me/5521970926700"><img src="https://img.shields.io/badge/WhatsApp-(21)%2097092--6700-6D28D9?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+  <a href="mailto:melp68984@gmail.com"><img src="https://img.shields.io/badge/Email-melp68984@gmail.com-7C3AED?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/mel-pereira-3207903a9"><img src="https://img.shields.io/badge/LinkedIn-Mel%20Pereira-7C3AED?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://wa.me/5521970926700"><img src="https://img.shields.io/badge/WhatsApp-(21)%2097092--6700-7C3AED?style=flat-square&logo=whatsapp&logoColor=white" /></a>
 </p>
 
 ---
 
-## 🌌 Mel's Arcade — Nave Espacial 💜
+## Arcade
 
 <p align="center">
-  <img src="./assets/nave.svg" alt="Nave espacial animada" width="720" />
+  <img src="./assets/nave.svg" alt="Animação de nave espacial" width="720" />
 </p>
-
-<p align="center">
-  <em>Use as setas do teclado mentalmente — ou só curta a viagem. 🚀</em>
-</p>
-
-> 💡 **Nota:** se o repositório estiver usando a branch `master`, troque `main` por `master` na URL acima.
 
 ---
 
-## 🕹️ Sobre Mim
+## Perfil
 
-```text
-╔══════════════════════════════════════════════════════════════╗
-║  > whoami                                                    ║
-║  Mel Pereira Guimarães                                       ║
-║  > status                                                    ║
-║  🟣 Estudante de Ciência da Computação (3º período)          ║
-║  🟣 Desenvolvedora Full Stack (Django + Frontend)            ║
-║  🟣 Pesquisadora de Iniciação Científica (IoT + Dados)       ║
-║  🟣 Bolsista PIBIT/CNPq · NITeP/UVA                         ║
-║  🟣 Fundadora do Capítulo Estudantil IEEE Computer Society   ║
-║  > missão                                                    ║
-║  Construir aplicações completas, eficientes e escaláveis,    ║
-║  unindo backends robustos em Django a interfaces modernas.   ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
----
-
-## 🛠️ Habilidades — Mapa de Poder
-
-<div align="center">
-
-### ⚔️ Backend & Dados
-| Habilidade | Nível | Badge |
-|---|---|---|
-| 🐍 Python | ████████░░ 80% | ![](https://img.shields.io/badge/-A855F7?style=flat-square) |
-| 🎯 Django | ████████░░ 80% | ![](https://img.shields.io/badge/-7C3AED?style=flat-square) |
-| 🚀 FastAPI | ██████░░░░ 60% | ![](https://img.shields.io/badge/-6D28D9?style=flat-square) |
-| 🔐 JWT / Auth | ████████░░ 80% | ![](https://img.shields.io/badge/-9333EA?style=flat-square) |
-| 🗄️ MySQL | ███████░░░ 70% | ![](https://img.shields.io/badge/-A855F7?style=flat-square) |
-| 🏛️ Oracle PL/SQL | ███████░░░ 70% | ![](https://img.shields.io/badge/-7C3AED?style=flat-square) |
-| 📐 Modelagem Relacional | ████████░░ 80% | ![](https://img.shields.io/badge/-6D28D9?style=flat-square) |
-
-### 🎨 Frontend
-| Habilidade | Nível | Badge |
-|---|---|---|
-| 🌐 HTML5 | █████████░ 90% | ![](https://img.shields.io/badge/-A855F7?style=flat-square) |
-| 🎨 CSS3 | ████████░░ 80% | ![](https://img.shields.io/badge/-7C3AED?style=flat-square) |
-| ⚡ JavaScript (ES6+) | ███████░░░ 70% | ![](https://img.shields.io/badge/-6D28D9?style=flat-square) |
-| 🅰️ Angular (em estudo) | ████░░░░░░ 40% | ![](https://img.shields.io/badge/-9333EA?style=flat-square) |
-
-### 🔧 Infra & Ferramentas
-| Habilidade | Nível |
+| | |
 |---|---|
-| 🐳 Docker (noções) | ████░░░░░░ 40% |
-| 🐧 Suporte técnico / SO | ████████░░ 80% |
-| 🔩 Manutenção de hardware | ███████░░░ 70% |
-| 🌿 Git & GitHub | ████████░░ 80% |
-| 📊 Pacote Office | ████████░░ 80% |
-
-### 🤖 IoT & Maker
-| Habilidade | Nível |
-|---|---|
-| 🔌 Arduino & Sensores | ███████░░░ 70% |
-| 🖨️ Modelagem e Impressão 3D | ███████░░░ 70% |
-| ✂️ Corte a laser | ██████░░░░ 60% |
-| 📡 IoT & Séries Temporais | ███████░░░ 70% |
-
-</div>
+| **Nome** | Mel Pereira Guimarães |
+| **Curso** | Bacharelado em Ciência da Computação (3º período) — UVA, conclusão prevista em Jan 2029 |
+| **Foco** | Desenvolvimento Full Stack com Django, automação de processos e banco de dados |
+| **Atuação** | Iniciação científica (IoT e séries temporais), bolsista PIBIT/CNPq, desenvolvimento web sob demanda |
+| **Disponibilidade** | Presencial, híbrido ou remoto — imediata |
 
 ---
 
-## 🧰 Stack em Ícones
+## Stack
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" alt="python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="45" alt="django" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" alt="javascript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" alt="html5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="css3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="45" alt="java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="45" alt="mysql" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="45" alt="oracle" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="45" alt="fastapi" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="45" alt="docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" alt="git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="45" alt="angular" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="45" alt="arduino" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="45" alt="mongodb" />
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,js,html,css,java,mysql,oracle,docker,git,github,angular,mongodb,arduino&perline=8" alt="Tecnologias" />
+</p>
+
+<p align="center">
+  <sub>Python · Django · FastAPI · JavaScript (ES6+) · HTML5 · CSS3 · Java · MySQL · Oracle PL/SQL · Docker · Git · GitHub · Angular (em estudo) · MongoDB (em estudo) · Arduino</sub>
 </p>
 
 ---
 
-## 🚀 Projetos em Destaque
+## Competências Técnicas
 
-### 🐾 PetMimos — Sistema de Gestão Veterinária
-> Sistema completo de gestão e atendimento veterinário com autenticação JWT.
+### Backend
+- Python, Django, FastAPI, APIs RESTful
+- Autenticação e autorização com JWT
+- SQLAlchemy, modelagem relacional
+- Oracle PL/SQL (lógica procedural, procedures, functions, triggers, packages)
+
+### Frontend
+- HTML5, CSS3, JavaScript (ES6+)
+- Angular (em estudo)
+- Interfaces responsivas integradas a backend Django
+
+### Infraestrutura e Ferramentas
+- Docker (noções), Git, GitHub
+- Suporte técnico, instalação e manutenção de sistemas operacionais
+- Manutenção de hardware, redes de computadores
+
+### IoT e Prototipagem
+- Arduino, sensores eletrônicos
+- Modelagem e impressão 3D, corte a laser
+- Monitoramento energético e análise de séries temporais
+
+### Bancos de Dados
+- MySQL, Oracle PL/SQL
+- Modelagem relacional
+- MongoDB (em estudo)
+
+---
+
+## Projetos
+
+### PetMimos — Sistema de Gestão e Atendimento Veterinário
+Sistema web completo para gestão de clínica veterinária, com autenticação JWT, controle de sessão e proteção de rotas.
 
 | Módulo | Descrição |
 |---|---|
-| 🔐 **Autenticação** | Cadastro/login com controle de sessão e proteção de rotas via JWT |
-| 📅 **Gestão & Agendamento** | Cadastro de clientes, pets e agendamento de banho & tosa |
-| 🤖 **Atendimento Inteligente** | Chatbot integrado para triagem e suporte inicial |
-| 🎨 **Interface** | Frontend responsivo integrado ao backend Django |
+| Autenticação | Cadastro e login com controle de sessão e proteção de rotas via JWT |
+| Gestão e Agendamento | Cadastro de clientes, pets e agendamento de banho e tosa |
+| Atendimento | Chatbot integrado para triagem e suporte inicial |
+| Interface | Frontend responsivo integrado ao backend em Django |
 
-**Stack:** `Python` · `Django` · `HTML5` · `CSS3` · `JavaScript` · `JWT`
-
----
-
-## 🔬 Pesquisa & Inovação
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  🔭 PIC-CET-26/14 — UVA                                      │
-│     Monitoramento Energético com IoT e Análise de Séries     │
-│     Temporais · Ago 2026 – Atual                             │
-│                                                              │
-│  ⚡ NITeP / UVA — PIBIT/CNPq                                 │
-│     Automação de processos · Suporte TI · UVA Maker          │
-│     Jul 2026 – Atual                                         │
-│                                                              │
-│  🎓 IEEE Computer Society & WIE                              │
-│     Fundadora do Capítulo Estudantil IEEE CS · 2026 – Atual  │
-└──────────────────────────────────────────────────────────────┘
-```
+**Stack:** Python · Django · HTML5 · CSS3 · JavaScript · JWT
 
 ---
 
-## 📈 GitHub Stats
+## Pesquisa e Inovação
+
+| Período | Atividade | Instituição |
+|---|---|---|
+| Ago 2026 – Atual | Pesquisadora Colaboradora (Iniciação Científica) — Monitoramento Energético com IoT e Análise de Séries Temporais (PIC-CET-26/14) | UVA |
+| Jul 2026 – Atual | Bolsista de Desenvolvimento Tecnológico e Inovação (PIBIT/CNPq) — automação de processos, suporte de TI e Laboratório UVA Maker | NITeP / UVA |
+| 2026 – Atual | Fundadora do Capítulo Estudantil IEEE Computer Society e voluntária no IEEE WIE | IEEE Rio de Janeiro |
+| Jan 2025 – Atual | Desenvolvedora Web Autônoma — desenvolvimento de sites e aplicações web sob demanda | Projetos independentes |
+
+---
+
+## Formação e Certificações
+
+**Bacharelado em Ciência da Computação** — Universidade Veiga de Almeida (UVA)
+Em andamento, previsão de conclusão em Janeiro de 2029.
+
+| Curso | Carga horária | Instituição | Período |
+|---|---|---|---|
+| Banco de Dados: Oracle PL/SQL | 20h | IFRS | Dez 2026 – Jan 2027 |
+| Automação de Sistemas | 30h | Aprenda Mais / MEC (IFRS) | Dez 2026 – Jan 2027 |
+| Rede de Computadores | — | FAETEC EAD | Out 2026 – Dez 2026 |
+| Programação em Python (Full Stack com Django) | — | Senac | Mar 2026 – Set 2026 |
+| Programa Seta — Suporte Técnico | — | CPS | Dez 2024 – Jun 2025 |
+
+---
+
+## Estatísticas
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mellpg&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0D1A&title_color=A855F7&icon_color=9333EA&text_color=E9D5FF" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mellpg&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0D1A&title_color=A855F7&text_color=E9D5FF" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=mellpg&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0D1A&title_color=A855F7&icon_color=7C3AED&text_color=E5E7EB" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mellpg&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0D1A&title_color=A855F7&text_color=E5E7EB" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=mellpg&theme=midnight-purple&hide_border=true&background=0D0D1A&ring=A855F7&fire=9333EA&currStreakLabel=E9D5FF" />
+  <img src="https://streak-stats.demolab.com?user=mellpg&theme=midnight-purple&hide_border=true&background=0D0D1A&ring=A855F7&fire=7C3AED&currStreakLabel=E5E7EB" />
 </p>
 
 ---
 
-## 🎓 Cursos & Certificações
-
-- 🗄️ **Banco de Dados: Oracle PL/SQL** (20h) — IFRS · Dez 2026 – Jan 2027
-- 🤖 **Automação de Sistemas** (30h) — Aprenda Mais/MEC (IFRS) · Dez 2026 – Jan 2027
-- 🌐 **Rede de Computadores** — FAETEC EAD · Out 2026 – Dez 2026
-- 🐍 **Programação em Python** — Senac (Full-stack com Django) · Mar 2026 – Set 2026
-- 🛠️ **Programa Seta** — CPS (Suporte técnico & hardware) · Dez 2024 – Jun 2025
-
----
-
-## 💜 Frase do Dia
-
-> *"Construir pontes entre o backend robusto e o frontend encantador — um commit de cada vez."* ✨
+<p align="center">
+  <sub>“Construir pontes entre o backend e o frontend, um commit de cada vez.”</sub>
+</p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=120&section=footer&text=Obrigada%20pela%20visita!%20%F0%9F%92%9C&fontSize=28&fontColor=E9D5FF" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=100&section=footer" />
 </p>
