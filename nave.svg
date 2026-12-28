@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0D1A"/>
+      <stop offset="100%" stop-color="#1A0B2E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ship" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E9D5FF"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+
+  <rect width="720" height="220" fill="url(#bg)"/>
+
+  <g fill="#E9D5FF">
+    <circle cx="40" cy="30" r="1"><animate attributeName="cx" from="720" to="0" dur="6s" repeatCount="indefinite"/></circle>
+    <circle cx="120" cy="80" r="1.2"><animate attributeName="cx" from="720" to="0" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="300" cy="50" r="1"><animate attributeName="cx" from="720" to="0" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="120" r="1.4"><animate attributeName="cx" from="720" to="0" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="650" cy="20" r="1"><animate attributeName="cx" from="720" to="0" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="200" cy="170" r="1.1"><animate attributeName="cx" from="720" to="0" dur="10s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#9333EA" opacity="0.6">
+    <circle cx="80" cy="140" r="2"><animate attributeName="cx" from="720" to="0" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="400" cy="30" r="1.8"><animate attributeName="cx" from="720" to="0" dur="16s" repeatCount="indefinite"/></circle>
+    <circle cx="600" cy="180" r="2.2"><animate attributeName="cx" from="720" to="0" dur="13s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g transform="translate(90,110)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -12; 0 0; 0 12; 0 0" dur="4s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="35" fill="url(#glow)" opacity="0.5"/>
+      <polygon points="-28,0 -52,-6 -52,6" fill="#A855F7" opacity="0.8">
+        <animate attributeName="points"
+          values="-28,0 -52,-6 -52,6; -28,0 -60,-9 -60,9; -28,0 -52,-6 -52,6"
+          dur="0.35s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="-30,0 20,-14 30,0 20,14" fill="url(#ship)" stroke="#E9D5FF" stroke-width="1.5"/>
+      <circle cx="2" cy="0" r="5" fill="#0D0D1A" stroke="#E9D5FF" stroke-width="1.5"/>
+      <polygon points="20,-14 26,-22 30,-14" fill="#6D28D9"/>
+      <polygon points="20,14 26,22 30,14" fill="#6D28D9"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="125" y="104" width="26" height="4" rx="2" fill="#E9D5FF">
+      <animate attributeName="x" from="125" to="720" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="125" y="112" width="26" height="4" rx="2" fill="#A855F7">
+      <animate attributeName="x" from="125" to="720" dur="1.4s" begin="0.35s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" dur="1.4s" begin="0.35s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="125" y="120" width="26" height="4" rx="2" fill="#7C3AED">
+      <animate attributeName="x" from="125" to="720" dur="1.4s" begin="0.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0" dur="1.4s" begin="0.7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="720 60; 300 60; 300 60; 300 60" dur="4s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="14" fill="#6D28D9" stroke="#E9D5FF" stroke-width="2"/>
+      <circle cx="-4" cy="-3" r="3" fill="#0D0D1A"/>
+      <circle cx="5" cy="4" r="2" fill="#0D0D1A"/>
+      <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.55;0.75;1" dur="4s" repeatCount="indefinite"/>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.55;0.62;1" dur="4s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="18" fill="none" stroke="#E9D5FF" stroke-width="2" filter="url(#blur)">
+          <animate attributeName="r" from="6" to="28" dur="4s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="720 160; 250 160; 250 160; 250 160" dur="5.2s" begin="1.8s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="11" fill="#9333EA" stroke="#E9D5FF" stroke-width="2"/>
+      <circle cx="-3" cy="-2" r="2.2" fill="#0D0D1A"/>
+      <circle cx="4" cy="3" r="1.6" fill="#0D0D1A"/>
+      <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.55;0.75;1" dur="5.2s" begin="1.8s" repeatCount="indefinite"/>
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;1;0" keyTimes="0;0.55;0.62;1" dur="5.2s" begin="1.8s" repeatCount="indefinite"/>
+        <circle cx="0" cy="0" r="16" fill="none" stroke="#E9D5FF" stroke-width="2" filter="url(#blur)">
+          <animate attributeName="r" from="5" to="24" dur="5.2s" begin="1.8s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="720 30; 380 30; 380 30; 380 30" dur="6.5s" begin="3s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="9" fill="#A855F7" stroke="#E9D5FF" stroke-width="1.8"/>
+      <animate attributeName="opacity" values="1;1;1;0" keyTimes="0;0.55;0.75;1" dur="6.5s" begin="3s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <g font-family="monospace" font-size="12" fill="#E9D5FF">
+    <text x="16" y="22">SCORE</text>
+    <text x="16" y="38" font-size="16" font-weight="bold">0000</text>
+    <text x="640" y="22" text-anchor="end">LEVEL</text>
+    <text x="640" y="38" text-anchor="end" font-size="16" font-weight="bold">∞</text>
+    <text x="360" y="212" text-anchor="middle" font-size="11" opacity="0.7">MEL · FULL STACK · DJANGO · AUTOMAÇÃO · IoT</text>
+  </g>
+</svg>
