@@ -18,7 +18,7 @@
 ## 🌌 Mel's Arcade — Nave Espacial 💜
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mellpg/mellpg/main/assets/nave.svg" alt="Nave espacial animada" width="720" />
+  <img src="./assets/nave.svg" alt="Nave espacial animada" width="720" />
 </p>
 
 <p align="center">
