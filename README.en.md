@@ -126,8 +126,8 @@ In progress, expected graduation January 2029.
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mellpg&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0D1A&title_color=A855F7&icon_color=7C3AED&text_color=E5E7EB" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mellpg&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D0D1A&title_color=A855F7&text_color=E5E7EB" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mellpg&theme=midnight_purple" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mellpg&theme=midnight_purple" height="165" />
 </p>
 
 <p align="center">
